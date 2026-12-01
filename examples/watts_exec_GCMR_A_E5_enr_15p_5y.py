@@ -172,7 +172,7 @@ params['Temperature Perturbation'] = 100  # K
 
 heat_flux_monitor = monitor_heat_flux(params)
 # run_openmc(build_openmc_model_GCMR, heat_flux_monitor, params)
-fuel_calculations(params)  # calculate the fuel mass and SWU
+
 
 # --- Previously calculated OpenMC results ---
 # To bypass OpenMC later, comment out run_openmc(...) above and uncomment these assignments.
@@ -180,6 +180,8 @@ params['Fuel Lifetime'] = 1786  # days
 params['Mass U235'] = 85655.7587486539  # g
 params['Mass U238'] = 484226.2801659319  # g
 params['Uranium Mass'] = 569.8820389145857  # kg
+
+fuel_calculations(params)  # calculate the fuel mass and SWU
 
 # **************************************************************************************************************************
 #                                         Sec. 6: Primary Loop + Balance of Plant
